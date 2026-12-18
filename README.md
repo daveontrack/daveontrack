@@ -116,27 +116,6 @@ I'm passionate about designing and developing modern software solutions that sol
 
 </div>
 
----
-
-## 📉 GitHub Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=daveontrack&bg_color=0d1117&color=66bb6a&line=2e7d32&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
-
-</div>
-
----
-
-## 🐍 Watch My Contributions Get Eaten!
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/daveontrack/daveontrack/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub Contribution Snake"/>
-
-</div>
-
----
 
 ## 🎯 Current Goals
 
