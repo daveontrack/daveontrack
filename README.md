@@ -32,13 +32,11 @@
 
 <img align="right" alt="Coding Animation" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-Hello! I'm **Dawit Mengesha Beriso**, a Full-Stack Software Developer and fifth-year Software Engineering student at **Haramaya University, Ethiopia** (expected graduation: 2027).
-
+Hello! I'm **Dawit Mengesha Beriso**, a Full-Stack Software Developer
 I have over **2 years of hands-on experience** building web applications through academic projects, independent development, and practical experience.
 
 I'm passionate about designing and developing modern software solutions that solve real-world problems.
 
-- 🎓 Fifth-year Software Engineering student.
 - 💻 Full-Stack Web Application Developer.
 - ⚙️ Interested in backend engineering and scalable APIs.
 - 🤖 Exploring Artificial Intelligence and AI-powered applications.
