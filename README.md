@@ -1,80 +1,77 @@
-# 👋 Hi, I'm Dawit Mengesha Beriso
+\#  👋 Hey, I'm Dawit Mengesha!  
 
-### Full-Stack Software Developer | AI & Web Application Developer
+I'm a web developer from Ethiopia, passionate about creating sleek and functional user interfaces.\<br> 
+I specialize in UI/UX design and love working with modern web technologies.\</h3>
 
-🚀 Building modern, scalable, and user-friendly digital solutions from Ethiopia 🇪🇹
+🖥 [My portfolio ]\([https://dawitmengesha.netlify.app/](https://dawitmengesha.netlify.app/))
 
-I'm a passionate Software Engineering student and Full-Stack Developer who enjoys transforming ideas into practical applications. I love building responsive user interfaces, developing reliable backend systems, and exploring how AI can make software smarter and more useful.
+\<img align="right" alt ="Coding " width="550" height="550" src="[https://media.tenor.com/BqbIhT4Mb7cAAAAM/programmer-rounded-edges.gif](https://media.tenor.com/BqbIhT4Mb7cAAAAM/programmer-rounded-edges.gif)">
+\<p align="left">  \</p>
 
-I believe in continuous learning, writing clean code, solving real-world problems, and building technology that makes a difference.
 
-🌐 **Portfolio:** [dawitmengesha.netlify.app](https://dawitmengesha.netlify.app)
+&#x20;💻 Tech Stack  
+\- Frontend:  React, React Native,Nextjs, Bootstrap, Tailwind CSS, JavaScript, HTML, CSS  
+\- Programming Languages: C++, Python, Java  
+\- Backend Technologies: Node.js, Express.js, PHP, MySQL,MONGOO DB, SUPABASE ,PostgreSQL
 
----
+\- 📫 How to reach me: Dawitberiso406@gmail.com
 
-## 💻 What I Do
+\- ⚡ Fun fact \*\*I am funny\*\*
 
-- 🎨 **Frontend Development:** Creating responsive, accessible, and engaging user interfaces.
-- ⚙️ **Backend Development:** Building APIs, server-side applications, and database-driven systems.
-- 📱 **Mobile Development:** Exploring and building cross-platform mobile applications.
-- 🤖 **AI Integration:** Exploring AI-powered applications and intelligent software solutions.
-- 🗄️ **Database Management:** Designing and working with relational and NoSQL databases.
+\<h3 align="left">🚀 Let's Connect \</h3> 
+\- GitHub: ([https://github.com/daveontrack](https://github.com/daveontrack)) \<br> 
+\- Telegram: ([https://t.me/Daveontrack](https://t.me/Daveontrack))  
 
----
+\<h3 align="left">Languages and Tools:\</h3>
 
-## 🛠️ Technologies & Tools
+\<div>
+&#x20; \<a href="[https://getbootstrap.com](https://getbootstrap.com)" target="\_blank" rel="noreferrer" style="margin-right: 10px;"> 
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg)" alt="bootstrap" width="40" height="40"/> 
+&#x20; \</a>
+&#x20; \<a href="[https://www.w3schools.com/css/](https://www.w3schools.com/css/)" target="\_blank" rel="noreferrer" style="margin-right: 10px;"> 
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg)" alt="css3" width="40" height="40"/> 
+&#x20; \</a>
+&#x20; \<a href="[https://expressjs.com](https://expressjs.com)" target="\_blank" rel="noreferrer" style="margin-right: 10px;"> 
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg)" alt="express" width="40" height="40"/> 
+&#x20; \</a>
+&#x20; \<a href="[https://www.w3.org/html/](https://www.w3.org/html/)" target="\_blank" rel="noreferrer" style="margin-right: 10px;"> 
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg)" alt="html5" width="40" height="40"/> 
+&#x20; \</a>
+&#x20; \<a href="[https://www.java.com](https://www.java.com)" target="\_blank" rel="noreferrer" style="margin-right: 10px;"> 
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg)" alt="java" width="40" height="40"/> 
+&#x20; \</a> 
+&#x20; \<a href="[https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)" target="\_blank" rel="noreferrer" style="margin-right: 10px;"> 
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg)" alt="javascript" width="40" height="40"/> 
+&#x20; \</a>
+\</div>
 
-**Frontend Development**
+\<div>
+&#x20; \<a href="[https://www.mongodb.com/](https://www.mongodb.com/)" target="\_blank" rel="noreferrer" style="margin-right: 10px;"> 
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg)" alt="mongodb" width="40" height="40"/> 
+&#x20; \</a>
+&#x20; \<a href="[https://www.mysql.com/](https://www.mysql.com/)" target="\_blank" rel="noreferrer" style="margin-right: 10px;"> 
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg)" alt="mysql" width="40" height="40"/> 
+&#x20; \</a>
+&#x20; \<a href="[https://nodejs.org](https://nodejs.org)" target="\_blank" rel="noreferrer" style="margin-right: 10px;"> 
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg)" alt="nodejs" width="40" height="40"/> 
+&#x20; \</a>
+&#x20; \<a href="[https://www.php.net](https://www.php.net)" target="\_blank" rel="noreferrer" style="margin-right: 10px;"> 
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg)" alt="php" width="40" height="40"/> 
+&#x20; \</a> 
+&#x20; \<a href="[https://www.python.org](https://www.python.org)" target="\_blank" rel="noreferrer" style="margin-right: 10px;"> 
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" alt="python" width="40" height="40"/> 
+&#x20; \</a>
 
-React • Next.js • React Native • JavaScript • TypeScript • HTML5 • CSS3 • Tailwind CSS • Bootstrap
+\</div>
+\<br>
 
-**Backend Development**
+\<p>\<img align="left" src="[https://github-readme-stats.vercel.app/api/top-langs?username=daveontrack&show_icons=true&locale=en&layout=compact](https://github-readme-stats.vercel.app/api/top-langs?username=daveontrack\&show_icons=true\&locale=en\&layout=compact)" alt="daveontrack" />\</p>
 
-Node.js • Express.js • Java • Spring Boot • Python • PHP • C# • ASP.NET Core • REST APIs
+\<p>\&nbsp;\<img align="right" src="[https://github-readme-stats.vercel.app/api?username=daveontrack&show_icons=true&locale=en](https://github-readme-stats.vercel.app/api?username=daveontrack\&show_icons=true\&locale=en)" alt="daveontrack" />\</p>
 
-**Databases & Backend Services**
+\<p>\<img align="center" src="[https://github-readme-streak-stats.herokuapp.com/?user=daveontrack&](https://github-readme-streak-stats.herokuapp.com/?user=daveontrack&)" alt="daveontrack" />\</p>
 
-PostgreSQL • MySQL • MongoDB • Supabase
+Always excited to collaborate and learn! ✨  
 
-**Tools & Platforms**
 
-Git • GitHub • VS Code • Postman • Figma
 
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=daveontrack&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=daveontrack\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="165" alt="GitHub statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=daveontrack&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=daveontrack\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Most used languages"/> \</p>
-
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=daveontrack&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=daveontrack\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/> \</p>
-
----
-
-## 🌐 Let's Connect
-
-I'm always interested in connecting with developers, collaborating on exciting projects, and exploring new opportunities.
-
-- 🌍 **Portfolio:** [Visit My Website](https://dawitmengesha.netlify.app/)
-- 💼 **GitHub:** [@daveontrack](https://github.com/daveontrack)
-- 💬 **Telegram:** [@Daveontrack](https://t.me/Daveontrack)
-- 📧 **Email:** [Dawitberiso406@gmail.com](mailto\:Dawitberiso406@gmail.com)
-
----
-
-## ⚡ A Little About Me
-
-- 🌱 Always learning and exploring new technologies.
-- 💡 Passionate about software engineering and problem-solving.
-- 🚀 Interested in Full-Stack Development, AI, and innovative applications.
-- 🤝 Open to collaboration, freelance projects, and professional opportunities.
-- 😄 Fun fact: I believe coding is serious business, but having fun while doing it is even better!
-
----
-
-\<p align="center">
-&#x20; \<b>💻 Turning ideas into code, and code into meaningful solutions.\</b>
-\</p>
-
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
-\</p>
