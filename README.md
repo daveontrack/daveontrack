@@ -66,60 +66,6 @@ I'm a fifth-year **Software Engineering student at Haramaya University**, Ethiop
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,git,github,postman,vscode" alt="Databases and tools"/>
 </p>
 
----
-
-## 🌟 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🌾 AgriLink
-
-An agricultural marketplace designed to connect farmers and buyers in Ethiopia.
-
-**Tech Stack:**
-- Next.js
-- Spring Boot
-- PostgreSQL
-- React Native
-
-[View Repository →](https://github.com/daveontrack/Agrolink)
-
-</td>
-<td width="50%">
-
-### 🏪 SCMS
-
-Sales and Customer Management System designed for Ethiopian retail businesses.
-
-**Tech Stack:**
-- ASP.NET Core 8
-- React
-- PostgreSQL
-- Entity Framework Core
-
-[View Repository →](https://github.com/daveontrack/SCMS)
-
-</td>
-</tr>
-<tr>
-<td colspan="2">
-
-### 🤖 PREPT Interview Marketplace
-
-An interview preparation and skill development platform.
-
-**Tech Stack:** Full-Stack Web Technologies
-
-[View Repository →](https://github.com/daveontrack/PREPT-AI-INTERWIV-MARKETPLACE)
-
-</td>
-</tr>
-</table>
-
----
-
 ## 📊 GitHub Statistics
 
 <div align="center">
